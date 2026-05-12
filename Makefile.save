@@ -1,0 +1,2 @@
+# Convert spaces to tabs for the deploy rule
+sed -i '' 's/^    /@\t/' Makefil
