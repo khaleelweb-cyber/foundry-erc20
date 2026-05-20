@@ -64,3 +64,13 @@ $ forge --help
 $ anvil --help
 $ cast --help
 ```
+# ManualToken ERC20
+
+A manual ERC20 token implementation built with Foundry.
+
+## Usage
+```bash
+forge build
+forge test
+forge script script/DeployManualToken.s.sol --rpc-url <RPC_URL> --broadcast
+```
